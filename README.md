@@ -107,10 +107,5 @@ FairTeam-AI/
 └── data/sample_chat.txt
 ```
 
-## 開發團隊
-- 隊員A：專案規劃、前端、報告生成
-- 隊員B：Git 分析、公平計算引擎
-- 隊員C：文字分析、文件撰寫
-
 ## 授權
 MIT License
