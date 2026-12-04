@@ -7,3 +7,10 @@ __pycache__/
 .vscode/
 *.log
 data/private/
+
+# 合成資料（可用 scripts/generate_synthetic_data.py 重新產生）
+data/synthetic/
+data/calibration/
+.pytest_cache/
+data/large/
+data/large_results.pkl
